@@ -7,7 +7,7 @@ from tensorflow.keras.callbacks import EarlyStopping
 from sklearn.preprocessing import MinMaxScaler
 
 FILENAME = "aviator_data.json"
-SEQ_LEN = 10
+SEQ_LEN = 4
 MIN_DATA = SEQ_LEN + 1
 
 scaler = MinMaxScaler(feature_range=(0, 1))
